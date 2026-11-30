@@ -56,15 +56,15 @@ This course follows the "I do, we do, you do" format. Generally, we will cover o
 
 ## PROGRAM STUDENT LEARNING OUTCOMES
 
-1)  Demonstrate the ability to import data into statistical software. (Specialized knowledge, quantitative fluency)
+1)  Import environmental data into statistical software. (Specialized knowledge, quantitative fluency)
 
 2)  Develop a workflow to clean and prepare data for analysis. (Quantitative fluency, applied learning).
 
-3)  Choose appropriate statistical models to answer scientific questions. (Quantitative fluency, critical thinking)
+3)  Evaluate statistical models for suitability to scientific questions and data characteristics. (Quantitative fluency, critical thinking)
 
-4)  Assess model output to ensure statistical model is appropriate. (Quantitative fluency, critical thinking, applied learning)
+4)  Evaluate statistical model adequacy using diagnostic output and relevant model assumptions. (Quantitative fluency, critical thinking, applied learning)
 
-5)  Interpret model output to answer scientific questions. (Quantitative fluency, critical thinking)
+5)  Analyze statistical model output in relation to scientific questions. (Quantitative fluency, critical thinking)
 
 6)  Create graphs and tables to effectively communicate data and conclusions. (Quantitative fluency, critical thinking, applied learning)
 
