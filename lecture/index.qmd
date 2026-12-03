@@ -1,0 +1,10 @@
+---
+title: "Lecture"
+listing:
+  contents:
+    - week_01_intro.qmd
+    - week_03_distributions.qmd
+  type: grid
+---
+
+Welcome to my research overview. Below are my active projects:
