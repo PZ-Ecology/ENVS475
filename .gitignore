@@ -8,3 +8,6 @@ ignore/
 /.quarto/
 *_cache/
 *_files/
+/_site/ 
+.Rproj.user/
+
