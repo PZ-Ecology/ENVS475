@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "ENVS475"
+  navbar:
+    left:
+      - text: Lecture
+        href: lecture/index.qmd
+      # - text: Assignments
+      #   href: assignments/index.qmd
+      # - text: Data
+      #   href: data/index.qmd
+
+format:
+  html:
+    theme: 
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: true
+
+execute:
+  freeze: auto
+
