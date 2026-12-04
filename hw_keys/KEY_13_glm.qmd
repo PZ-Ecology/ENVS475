@@ -224,7 +224,7 @@ We will test the hypothesis that survival depends on the distance from the city 
 #| eval: true
 #| echo: true
 
-moth <- data("case2102") |>
+moth <- case2102 |>
   as_tibble()
 moth
 ```
