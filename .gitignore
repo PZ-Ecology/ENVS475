@@ -11,4 +11,5 @@ ignore/
 *_files/
 /_site/ 
 .Rproj.user/
-
+docs/
+*/figure-html/*
