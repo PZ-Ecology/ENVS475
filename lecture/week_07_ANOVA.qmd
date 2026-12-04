@@ -1,8 +1,6 @@
 ---
 title: "Lecture 07 ANOVA"
-format: 
-  html:
-    embed-resources: true
+format: html
 editor: visual
 toc: true
 toc-depth: 2
@@ -142,11 +140,11 @@ $$E[y_j] = \beta_0 + \beta_1x_{1j} + \beta_2x_{2j}$$
 
 -   The following table shows the values of $x_{1j}$ and $x_{2j}$ for each group
 
-| Group   | $x_{1j}$ | $x_{2j}$ |
-|---------|----------|----------|
-| `ctrl`  | 0        | 0        |
-| `trt1`  | 1        | 0        |
-| `trt2`  | 0        | 1        |
+| Group  | $x_{1j}$ | $x_{2j}$ |
+|--------|----------|----------|
+| `ctrl` | 0        | 0        |
+| `trt1` | 1        | 0        |
+| `trt2` | 0        | 1        |
 
 -   For the `ctrl` group, both $\beta_1$ and $\beta_2$ are cancelled out because they are multiplied by 0
 

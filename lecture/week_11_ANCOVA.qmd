@@ -1,8 +1,6 @@
 ---
 title: "Lecture Week 11: ANCOVA"
-format: 
-  html:
-    embed-resources: true
+format: html
 editor: visual
 toc: true
 toc-depth: 2
@@ -332,7 +330,7 @@ $$ \text{Yield}_{well-watered} = (8.49 + 0.2642) - (6.47 - 1.35) * \text{Ozone} 
 
 Note that these equations will be slightly different from what `geom_smooth(method = "lm")` will estimate. To see how to plot the estimated model fits in `ggplot`, see the appendix of this lab.
 
-## Using `predict()` 
+## Using `predict()`
 
 -   Make a new data frame with values of predictor variables
 
@@ -354,8 +352,8 @@ new_y <- predict(df_lm,
 head(new_y)
 ```
 
-:::callout-note
-For the homework, you will be calculating a *prediciton* interval.  
+::: callout-note
+For the homework, you will be calculating a *prediciton* interval.
 
 -   Change the above to be: `interval = "predict"`
 :::
@@ -401,7 +399,7 @@ ggplot(df,
 
 # Summary
 
--   ANCOVA combines a linear regression with ANOVA  
--   It is useful to see if the relationship between y and a continuous predictor (x) is different based on some grouping predictor variable (categorical x)  
--   ANCOVA models can be much more complex with multiple categorical variables, multiple continuous variables  
--   They can also be used to estimate non-linear relationships  
+-   ANCOVA combines a linear regression with ANOVA\
+-   It is useful to see if the relationship between y and a continuous predictor (x) is different based on some grouping predictor variable (categorical x)\
+-   ANCOVA models can be much more complex with multiple categorical variables, multiple continuous variables\
+-   They can also be used to estimate non-linear relationships

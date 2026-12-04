@@ -1,8 +1,6 @@
 ---
 title: "Week 09: Regression"
-format: 
-  html:
-    embed-resources: true
+format: html
 editor: visual
 toc: true
 toc-depth: 2
@@ -398,6 +396,7 @@ ggplot(msleep,
   stat_qq()+
   stat_qq_line()
 ```
+
 ```{r}
 msleep_lm <- lm(brainwt ~ bodywt, data = msleep)
 ```
@@ -417,9 +416,9 @@ ggplot(msleep_lm,
   theme_bw()
 ```
 
-### Log-Log transformation  
+### Log-Log transformation
 
--   We can do a log~10~ transformation on this data to see how it looks  
+-   We can do a log~10~ transformation on this data to see how it looks
 
 -   For plotting, we have two options for log~10~ transformation
 
@@ -447,9 +446,9 @@ ggplot(msleep,
   theme_bw() 
 ```
 
--   Notice the name of the axes  
+-   Notice the name of the axes
 
-#### Fit the model on tranformed variables  
+#### Fit the model on tranformed variables
 
 ```{r}
 msleep_log_lm <- lm(log(brainwt) ~ log(bodywt), data = msleep)
@@ -464,7 +463,6 @@ ggplot(msleep,
   stat_qq_line()
 ```
 
-
 ### Assumption: Equal variance of residuals
 
 Before we look at the results, let's check our post-model fit assumption with a fitted vs. residuals plot.
@@ -476,11 +474,12 @@ ggplot(msleep_log_lm,
     geom_hline(yintercept = 0) +
   theme_bw()
 ```
--   Continue with interpreting the log-log transformed model  
+
+-   Continue with interpreting the log-log transformed model
 
 -   Note that the line for this model has both x and y on the log-scale
 
--   We need to transform the estimated values to "real" numbers on the original scale  
+-   We need to transform the estimated values to "real" numbers on the original scale
 
 ```{r}
 summary(msleep_log_lm)
@@ -495,6 +494,7 @@ $$
 ```{r}
 exp(-4.8 * 0.76 * log(50))
 ```
+
 -   $6.34 * 10^{-7}$ kg
 
 # Summary
@@ -507,8 +507,8 @@ exp(-4.8 * 0.76 * log(50))
 
 -   $\beta_1$ tells us how $y$ changes with an increase in $x$ of 1 unit
 
--   Transformations can deal with data that fails assumptions  
+-   Transformations can deal with data that fails assumptions
 
--   There are many transformations out there  
+-   There are many transformations out there
 
--   Always back-calculate your results to the original scale  
+-   Always back-calculate your results to the original scale

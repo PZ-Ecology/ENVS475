@@ -1,9 +1,6 @@
 ---
 title: "Lecture Week 05: linear models"
-format: 
-  html:
-    embed-resources: true
-    link-external-newwindow: true
+format: html
 editor: visual
 toc: true
 toc-depth: 2

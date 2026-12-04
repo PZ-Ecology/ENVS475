@@ -1,8 +1,6 @@
 ---
 title: "Lecture Week 13: GLM"
-format: 
-  html:
-    embed-resources: true
+format: html
 editor: visual
 toc: true
 toc-depth: 3
@@ -369,7 +367,7 @@ ggplot(binom_df,
 
 -   Note that the values can "pile up" on 0 or 1 when $p$ is low or high, respectively.
 
-## Beetle data  
+## Beetle data
 
 -   The `beetle.csv` contains examining the lethal effects of a pesticide on the flour beetle *Tribolium confusum*. The data was originally published in 1935 and has been used extensively in introductory statistics texts
 

@@ -1,8 +1,6 @@
 ---
 title: "Lecture Week 03: Distributions"
-format: 
-  html:
-    embed-resources: true
+format: html
 editor: visual
 toc: true
 toc-depth: 2
