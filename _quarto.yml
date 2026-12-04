@@ -6,18 +6,20 @@ website:
   title: "ENVS475"
   navbar:
     left:
-      - text: Lecture
-        menu: 
-          - text: Week 01 Introduction
-            href: lecture/week_01_intro.qmd
-          - text: Week 02 RxP Data
-            href: lecture/week_02_RxP-data.qmd
-      - text: Assignments
-        menu: 
-          - text: Week 02 Intro
-            href: assignments/HW_02_intro-R.qmd
-          - text: Week 03 Distributions
-            href: assignments/HW_03_normal_dist.qmd
+      - text: Syllabus
+        href: Syllabus_2026.qmd
+      # - text: Lecture
+      #   menu: 
+      #     - text: Week 01 Introduction
+      #       href: lecture/week_01_intro.qmd
+      #     - text: Week 02 RxP Data
+      #       href: lecture/week_02_RxP-data.qmd
+      # - text: Assignments
+      #   menu: 
+      #     - text: Week 02 Intro
+      #       href: assignments/HW_02_intro-R.qmd
+      #     - text: Week 03 Distributions
+      #       href: assignments/HW_03_normal_dist.qmd
       # - text: Assignments
       #   href: assignments/index.qmd
       # - text: Data
