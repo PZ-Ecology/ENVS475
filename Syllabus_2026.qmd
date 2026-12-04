@@ -1,15 +1,5 @@
 ---
 title: "Syllabus 2026"
-format: 
-  html:
-    embed-resources: true
-editor: visual
-toc: true
-toc-depth: 2
-number-sections: true
-theme:
-  light: flatly
-  dark: darkly
 ---
 
 ## Instructor Information
