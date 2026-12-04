@@ -12,4 +12,4 @@ ignore/
 /_site/ 
 .Rproj.user/
 docs/
-*/figure-html/*
+**/figure-html/
