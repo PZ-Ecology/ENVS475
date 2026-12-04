@@ -7,7 +7,17 @@ website:
   navbar:
     left:
       - text: Lecture
-        href: lecture/index.qmd
+        menu: 
+          - text: Week 01 Introduction
+            href: week_01_intro.qmd
+          - text: Week 02 RxP Data
+            href: week_02_RxP-data.qmd
+      - text: Assignments
+        menu: 
+          - text: Week 02 Intro
+            href: HW_02_intro-R.qmd
+          - text: Week 03 Distributions
+            href: HW_03_normal.dist.qmd
       # - text: Assignments
       #   href: assignments/index.qmd
       # - text: Data
