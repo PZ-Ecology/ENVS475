@@ -8,10 +8,10 @@ website:
     left:
       - text: Syllabus
         href: Syllabus_2026.qmd
-      # - text: Lecture
-      #   menu:
-      #     - text: Week 01 Introduction
-      #       href: lecture/week_01_intro.qmd
+      - text: Lecture
+        menu:
+          - text: Week 01 Introduction
+            href: lecture/week_01_intro.qmd
       #     - text: Week 02 RxP Data
       #       href: lecture/week_02_RxP-data.qmd
       # - text: Assignments
