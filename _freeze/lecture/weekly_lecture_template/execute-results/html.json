@@ -1,0 +1,15 @@
+{
+  "hash": "9a293655049c8747542b9eee8973b432",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Lecture Week Number: Topic\"\nformat: \n  html:\n    embed-resources: true\neditor: visual\ntoc: true\ntoc-depth: 2\nnumber-sections: true\ntheme:\n  light: flatly\n  dark: darkly\nexecute: \n  cache: true\n---\n\n\n\n\n\n# Overview\n\n# Setup\n\n### Libraries\n\n\n\n::: {.cell}\n\n```{.r .cell-code}\nlibrary(tidyverse)\n```\n:::\n\n\n\n### Data\n\n\n\n::: {.cell}\n\n```{.r .cell-code}\nrxp <- read.csv(\"data/RxP.csv\",\n                stringsAsFactors = TRUE)\n```\n:::\n\n\n\n# Lecture Outline\n\n# Summary\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
