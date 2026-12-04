@@ -1,15 +1,5 @@
-.Rproj.user
-.Rhistory
-.RData
-.Ruserdata
-
-ignore/
-
 /.quarto/
-*_cache/
-*_cache*
-*_files/
 /_site/ 
 .Rproj.user/
-docs/
-**/figure-html/
+
+ignore/
