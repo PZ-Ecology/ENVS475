@@ -9,7 +9,6 @@ format: html
 editor: visual
 toc: true
 toc-depth: 2
-embed-resources: true
 theme:
   light: flatly
   dark: darkly
@@ -75,7 +74,7 @@ You will also need to overwrite your `year` column to be a character or factor, 
 
 Use `as_tibble()` to print the `scandens` object to your console and ensure the `year` column is either a `character` or a `factor`
 
-### The rest of this homework assignment will only use the `scandens` object. 
+### The rest of this homework assignment will only use the `scandens` object.
 
 ```{r}
 scandens <- finch %>%
@@ -197,7 +196,6 @@ display(flm1)
 # mean 2012
 14.12 - 0.70
 ```
-
 
 2.6 Make a scatter plot of the `scandens` data which separates the observations by year, and includes a point for the estimated group means.\
 + In the `stat_summary()` function, set `shape = 18` and `size = 6`.

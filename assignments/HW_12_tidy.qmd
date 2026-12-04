@@ -10,7 +10,6 @@ editor: visual
 toc: true
 toc-depth: 2
 df-print: kable
-embed-resources: true
 theme:
   light: flatly
   dark: darkly

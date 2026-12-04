@@ -9,12 +9,10 @@ format: html
 editor: visual
 toc: true
 toc-depth: 2
-embed-resources: true
 theme:
   light: flatly
   dark: darkly
 ---
-
 
 ```{r}
 #| label: setup
@@ -104,7 +102,6 @@ We will be formally testing whether the true population mean of human body tempe
 # Alternative: Mu != 98.6 OR Mu - 98.6 != 0
 ```
 
-
 1.2 Make a box plot of body temperature. Be sure to include a dashed line at our $\mu_0$ value
 
 ```{r}
@@ -117,12 +114,12 @@ ggplot(data = bt_samp,
              color = "dodgerblue") +
   theme_bw()
 ```
+
 1.3 Add a comment to your script making a prediction: Do you think the average body temperature is going to be different from 98.6 degrees? Why or why not?
 
 ```{r}
 # Not graded, just looking for interpretation and that you are thinking about the data and hypotheses. 
 ```
-
 
 1.4 Extract the `body_temp` column/variable from `bt_samp` and store it as a vector called `b`.
 
@@ -146,7 +143,6 @@ b
 ```{r}
 (t_statistic <- (mean_b - 98.6) / sem_b)
 ```
-
 
 1.7 calculate the critical value of t for this analysis and store it as a variable.
 
@@ -173,8 +169,7 @@ t_critical
 pt(t_statistic, df = length(b)-1) *2
 ```
 
-1.10 Write out an interpretation sentence for the results of your manually calculated one-sample t-test. Be sure to include the estimated mean body temperature ($\pm \text{SE}$) as well as the t-statistic, the p-value, and the degrees of freedom.
--   Also include a sentence saying whether or not your prediction above was correct or not. 
+1.10 Write out an interpretation sentence for the results of your manually calculated one-sample t-test. Be sure to include the estimated mean body temperature ($\pm \text{SE}$) as well as the t-statistic, the p-value, and the degrees of freedom. - Also include a sentence saying whether or not your prediction above was correct or not.
 
 ```{r}
 # reject the null hypothesis, t = -5.455, p < 0.001, df = 129
@@ -229,7 +224,6 @@ All of the following questions refer to the `scandens` object.
 
 2.1 Add a comment to your homework script stating the null and alternative hypotheses. Make sure to put each hypothesis on its own line. Make sure that your alternative hypothesis is 2-tailed.
 
-
 ```{r}
 # one of the two sets of hypotheses need to be included
 
@@ -240,8 +234,7 @@ All of the following questions refer to the `scandens` object.
 # ALT: Beak length Mu_2012 \ne Mu_1975
 ```
 
-
-2.2 Make a box plot of `bdepth` separated by year. 
+2.2 Make a box plot of `bdepth` separated by year.
 
 ```{r}
 ggplot(data = scandens, 
@@ -256,8 +249,6 @@ ggplot(data = scandens,
 ```{r}
 # Not graded, just looking for interpretation and that you are thinking about the data and hypotheses. 
 ```
-
-
 
 2.4 Use the `lm()` function to perform a 2-sample t-test on whether or not the average `blength` (in mm) is equal between the two years of data.
 
@@ -282,14 +273,13 @@ summary(fit_2)
 # The adjusted R2 value of 0.1772 means that this model explains 17.72% of the variation in our response variable, beak depth. 
 ```
 
-
 ## Problem 3: two-sample t-test
 
 ### Data: `bt_samp`
 
 We want to know if the average `heart_rate` differs between males and females.
 
-If you haven't already, read the `bt_samp.csv` file into R. 
+If you haven't already, read the `bt_samp.csv` file into R.
 
 ```{r, eval = FALSE, echo = TRUE}
 bt_samp <- read_csv("data/body_temp_hr.csv")
@@ -307,7 +297,7 @@ bt_samp <- read_csv("data/body_temp_hr.csv")
 # ALT: Mu_females \ne Mu_males
 ```
 
-3.2 Make a box plot of `heart_rate` separated by `sex`. 
+3.2 Make a box plot of `heart_rate` separated by `sex`.
 
 ```{r}
 ggplot(data = bt_samp, 
@@ -316,13 +306,12 @@ ggplot(data = bt_samp,
   geom_boxplot() +
   theme_bw()
 ```
+
 3.3 Add a comment to your script making a prediction: Do you think the averages will be different? Why or why not?
 
 ```{r}
 # Not graded, just looking for interpretation and that you are thinking about the data and hypotheses. 
 ```
-
-
 
 3.4 Use the `lm()` function to perform a 2-sample t-test on whether or not the average `heart_rate` is equal between females and males.
 
@@ -340,7 +329,6 @@ summary(fit_3)
 # difference: -0.78 \pm 1.24
 ```
 
-
 3.6 Add a comment to your script interpreting the results of your analysis. Be sure to refer back to the null and alternative hypotheses (reject or fail to reject?) include the t-statistic and the p-value in your answer. Write a separate sentence interpreting the adjusted R^2^ value
 
 ```{r}
@@ -352,35 +340,28 @@ summary(fit_3)
 
 ## Problem 4: paired t-test
 
-### Data: `darwin_maize`  
+### Data: `darwin_maize`
 
-As mentioned in class, Darwin's maize experiment was looking at the difference in height for self- and cross-pollinated plants. 
--   The study design that Darwin employed was actually a paired design, in which he raised paired individuals (one self- and one cross-pollinated) in the same pot. 
--   This is a method for controlling for unintended variation in conditions. 
--   For example, maybe pair 1 had less water or nutrients, so both individuals came out shorter that would be expected. 
--   Instead of averaging across all self- and cross-pollinated individuals, we can analyze this data as a paired design and only look at the *difference* in heights among the pairs. 
+As mentioned in class, Darwin's maize experiment was looking at the difference in height for self- and cross-pollinated plants. - The study design that Darwin employed was actually a paired design, in which he raised paired individuals (one self- and one cross-pollinated) in the same pot. - This is a method for controlling for unintended variation in conditions. - For example, maybe pair 1 had less water or nutrients, so both individuals came out shorter that would be expected. - Instead of averaging across all self- and cross-pollinated individuals, we can analyze this data as a paired design and only look at the *difference* in heights among the pairs.
 
-
-If you haven't already, read the `darwin_maize.csv` file into R. 
+If you haven't already, read the `darwin_maize.csv` file into R.
 
 ```{r, eval = FALSE, echo = TRUE}
 darwin_maize <- read_csv("data/darwin_maize.csv")
 ```
 
-
-4.1 Add a comment to your homework script stating the null and alternative hypotheses for a paired t-test analysis. Make sure to put each hypothesis on its own line. Make sure that your alternative hypothesis is 2-tailed.  
+4.1 Add a comment to your homework script stating the null and alternative hypotheses for a paired t-test analysis. Make sure to put each hypothesis on its own line. Make sure that your alternative hypothesis is 2-tailed.
 
 ```{r}
 # there is no average difference between the two groups (Self V Cross): \mu_d = 0
 # There is a difference between the two groups: \mu_d \ne 0
 ```
 
-4.2. Make a new data object called `darwin_diff` which includes the `difference` in `heights` for each `pair` in the data set. 
-  + As in the lab, the way the data is structured does not make this task simple, but we can use `group_by()` function before using the `-diff()` function inside of `mutate()` to accomplish this.  
-  + See the `caterpillar` example from the lab.  
-  + **Hint** your new object should contain the following columns: `pair` and `difference`.  
-  + Make sure to print out your new `darwin_diff` object at the end of this problem.  
-  
+4.2. Make a new data object called `darwin_diff` which includes the `difference` in `heights` for each `pair` in the data set. + As in the lab, the way the data is structured does not make this task simple, but we can use `group_by()` function before using the `-diff()` function inside of `mutate()` to accomplish this.\
++ See the `caterpillar` example from the lab.\
++ **Hint** your new object should contain the following columns: `pair` and `difference`.\
++ Make sure to print out your new `darwin_diff` object at the end of this problem.
+
 ```{r}
 darwin_diff <- darwin_maize |>
   group_by(pair) |>
@@ -388,7 +369,6 @@ darwin_diff <- darwin_maize |>
 
 darwin_diff
 ```
-
 
 4.3 Make a box plot of the difference in plant heights and include a reference line at 0. Be sure to use the `darwin_diff` object you created above.
 
@@ -409,23 +389,21 @@ ggplot(data = darwin_diff,
 # Not graded, just looking for interpretation and that you are thinking about the data and hypotheses. 
 ```
 
+4.5 Use `lm()` function to formally test your hypothesis.\
++ Store the output of `lm()` in a new data object, and then use the `summary()` function to print out the results.
 
-4.5 Use `lm()` function to formally test your hypothesis.  
-  + Store the output of `lm()` in a new data object, and then use the `summary()` function to print out the results. 
-  
 ```{r}
 paired_fit <- lm(difference ~ 1, data = darwin_diff)
 summary(paired_fit)
 ```
 
-
-4.6 Add a comment to your script describing the estimated average and standard error for the difference between the two groups. 
+4.6 Add a comment to your script describing the estimated average and standard error for the difference between the two groups.
 
 ```{r}
 # estimated average difference  between cross and self groups = 2.617 \pm 1.218 
 ```
 
-4.7 Add a comment to your script interpreting the results of your analysis. Be sure to refer back to the null and alternative hypotheses (reject or fail to reject?) include the t-statistic, the degrees of freedom, and the p-value in your answer. 
+4.7 Add a comment to your script interpreting the results of your analysis. Be sure to refer back to the null and alternative hypotheses (reject or fail to reject?) include the t-statistic, the degrees of freedom, and the p-value in your answer.
 
 ```{r}
 # Based on the data, we reject the null hypothesis and conclude that there is a difference in height between the sel- and cross-pollinated groups (t-stat = 2.15, p = 0.0497, df = 14)
