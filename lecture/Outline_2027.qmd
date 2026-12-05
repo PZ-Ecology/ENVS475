@@ -23,7 +23,7 @@ library(tidyverse)
 dates <- seq(
   from = as.Date("2027-01-25"), 
   by = "week", 
-  length.out = 16 # Change this to the number of rows/weeks you need
+  length.out = 17 # Change this to the number of rows/weeks you need
 )
 
 # 2. Combine with your other columns into a data frame
@@ -37,10 +37,10 @@ schedule <- data.frame(
             "Spring Break", "ANOVA with Interactions",
             "Linear Regression", "ANCOVA",
             "Tidy Data", "GLM",
-            "Open", "Open"
+            "Open", "Open", "Open"
             ),
-  Reading = rep("", 16), 
-  Notes = rep("", 16) # Empty column placeholder
+  Reading = rep("", 17), 
+  Notes = rep("", 17) # Empty column placeholder
 )
 
 # 3. Render as a clean Quarto table
