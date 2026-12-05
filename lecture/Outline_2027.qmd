@@ -1,0 +1,246 @@
+---
+title: "Spring 2027 outline"
+format: html
+editor: visual
+---
+
+## Course Outline
+
+The following is an outline of weekly topics. The outline is tentative and subject to change.
+
+## Schedule at a glance
+
+Unless otherwise noted, readings refer to [The New Statistics with R (2nd ed.) by Andy Hector](https://global.oup.com/academic/product/the-new-statistics-with-r-9780198798187?cc=us&lang=en&), which is available as an eText from CMU's library.
+
+```{r}
+#| echo: false
+
+library(tidyverse)
+
+# 1. Generate a sequence of weekly dates
+dates <- seq(
+  from = as.Date("2027-01-25"), 
+  by = "week", 
+  length.out = 16 # Change this to the number of rows/weeks you need
+)
+
+# 2. Combine with your other columns into a data frame
+schedule <- data.frame(
+  Start_Date = format(dates, "%b %d"), # Formats as "Jan 05"
+  Week_Date = 1:16,
+  Topic = c("Introduction", "Basic Programming",
+            "Distributions", "Quarto",
+            "Summary Stats", "Linear Models",
+            "t-tests", "ANOVA",
+            "Spring Break", "ANOVA with Interactions",
+            "Linear Regression", "ANCOVA",
+            "Tidy Data", "GLM",
+            "Open", "Open"
+            ),
+  Reading = rep("", 16), 
+  Notes = rep("", 16) # Empty column placeholder
+)
+
+# 3. Render as a clean Quarto table
+knitr::kable(schedule,
+             col.names = gsub("_", " ", names(schedule)),
+             align = "c")
+```
+
+## Detailed outline
+
+1.  W1: Intro to course and RStudio.
+
+    -   Course syllabus and policies
+
+    -   Grade
+
+        -   Homework
+
+        -   Final project
+
+    -   Software installation
+
+    -   R Studio Project
+
+        -   Setup
+
+        -   File structure
+
+        -   Options
+
+    -   Assignment
+
+        -   Software installation
+
+        -   Class R Studio Project setup
+
+2.  W2: Intro to R and RxP data.
+
+    -   Intro to R
+
+        -   Basic Programming
+
+        -   Objects
+
+            -   Types
+
+            -   Saving/modifying objects
+
+        -   Functions
+
+        -   Tidy data
+
+    -   `RxP.csv` data
+
+        -   Introduction
+
+        -   Basic data exploration, manipulation, and visualization
+
+    -   Assignment
+
+        -   Basic exploration, visualization, and manipulation of the `galapago-finches.csv` data
+
+3.  W3: Quarto
+
+    -   What is Quarto?
+
+    -   Making a Quarto document
+
+    -   Rendering to html
+
+    -   Document YAML
+
+    -   Text format
+
+    -   Code blocks
+
+        -   options
+
+4.  W4: Number Distributions.
+
+    1.  Normal distribution
+
+        1.  Describe it
+
+        2.  Compare normal distributions
+
+    2.  Empirical rule
+
+    3.  R functions: `_norm()`
+
+    4.  Standard normal and z-scores
+
+    5.  Some other distributions and transformations
+
+5.  W5: Summary Statistics.
+
+    1.  Populations vs samples
+
+        1.  Parameters vs. estimates
+
+    2.  Summarize data
+
+        1.  Location and Spread
+
+    3.  Inferential stats
+
+        1.  SE
+
+    4.  Is my data normal?
+
+        1.  Compare density and boxplots
+
+        2.  Formal tests of distributions
+
+    5.  Log-transformation
+
+6.  W6: Comparing two means.
+
+    1.  Hypothesis testing
+
+    2.  Introduction to the t-test
+
+        1.  1- and 2-tailed tests
+
+            1.  Generally 2-tailed in this course
+
+    3.  Different types of t-tests
+
+        1.  one-, two-sample, and paired t-tests
+
+    4.  functions
+
+        1.  `t.test()`
+
+        2.  `lm()`
+
+    5.  Data format
+
+        1.  One-sample t-test - same for both functions
+
+            1.  `function(y ~ 1, data = data)`
+
+            2.  Testing to see if y is different from 0
+
+            3.  If you want to test another value (i.e., stream pH different from 7?):
+
+                1.  `function(y - 7 ~ 1, data = data)`
+
+        2.  two sample - same for both functions
+
+            1.  y = response column, x = "group" column
+
+            2.  `function(y~x, data = data)`
+
+        3.  Paired
+
+            1.  X and y are two vectors:
+
+                1.  `t.test(x, y, paired = TRUE)`
+
+            2.  y = response and x = group (i.e., before/after)
+
+                1.  `t.test(y ~ group, paired = TRUE, data = data)`
+
+            3.  Calculate the difference in each pair
+
+                1.  i.e., `diff = before - after`
+
+                2.  both: `function(diff ~1, data = data)`
+
+7.  W7: Comparing multiple means.
+
+    1.  Basic, one-way ANOVA
+
+        1.  Post-hoc pairwise comparisons
+
+    2.  ANOVA with multiple Factors
+
+    3.  Two-way ANOVA with interaction
+
+    4.  Pairwise comparisons with other ANOVAs
+
+8.  W8: Tidy Data.
+
+9.  W9: Linear Regression.
+
+    1.  Fitting
+
+    2.  Predicting
+
+10. W10: ANCOVA - combining ANOVA and Linear Regression.
+
+    1.  Type 1, 2, and 3 tests
+
+11. W11: Generalized Linear Models - When your response is non-normal.
+
+12. W12: Hierarchical Models.
+
+13. Project: Find a dataset.
+
+14. Project: Summarize your data.
+
+15. Project: Analyze your data.
+
+16. Final: Submit full analysis.

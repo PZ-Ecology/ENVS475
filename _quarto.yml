@@ -8,8 +8,12 @@ website:
     left:
       - text: Home  
         href: index.qmd
-      - text: Syllabus
-        href: Syllabus_2026.qmd
+      - text: Info
+        menu: 
+          - text: Syllabus
+            href: Syllabus_2026.qmd
+          - text: Schedule
+            href: lecture/Outline_2027.qmd
       - text: Lecture
         menu:
           - text: Week 01 Introduction
