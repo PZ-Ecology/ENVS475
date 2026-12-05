@@ -1,0 +1,6 @@
+---
+title: "index"
+format: html
+---
+
+This website contains all the materials for ENVS 475 Experimental Analysis taught by Justin Pomeranz at Colorado Mesa University. 
