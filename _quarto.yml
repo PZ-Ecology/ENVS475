@@ -15,7 +15,7 @@ website:
     #     - text: Week 02 RxP Data
     #       href: lecture/week_02_RxP-data.qmd
           - text: Week 03 Normal Distribution
-            href: week_03_distributions.qmd
+            href: lecture/week_03_distributions.qmd
       # - text: Assignments
       #   menu: 
       #     - text: Week 02 Intro
