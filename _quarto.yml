@@ -6,6 +6,7 @@ website:
   title: "ENVS475"
   navbar:
     left:
+        href: index.qmd
       - text: Syllabus
         href: Syllabus_2026.qmd
       - text: Lecture
