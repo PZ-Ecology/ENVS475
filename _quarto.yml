@@ -16,10 +16,12 @@ website:
     #       href: lecture/week_02_RxP-data.qmd
           - text: Week 03 Normal Distribution
             href: lecture/week_03_distributions.qmd
-      # - text: Assignments
-      #   menu: 
-      #     - text: Week 02 Intro
-      #       href: assignments/HW_02_intro-R.qmd
+          - text: Week 04 Basic Stats
+            href: lecture/week_04_basic_stats.qmd
+      - text: Assignments
+        menu:
+          - text: Week 02 Intro
+            href: assignments/HW_02_intro-R.qmd
           # - text: Week 03 Distributions
           #   href: assignments/HW_03_normal_dist.qmd
       # - text: Assignments
