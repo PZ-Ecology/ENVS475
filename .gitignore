@@ -3,5 +3,8 @@
 .Rproj.user/
 .Rhistory
 
+*_files/
+*_cache/
+
 ignore/
 renv/library
