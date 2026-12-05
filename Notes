@@ -1,0 +1,7 @@
+When adding new pages or updating material
+1. Add .qmd file to appropriate subfolder, or modify existing .qmd file
+2. Render the file locally
+3. For new files, add to the appropriate navbar menu in the _quarto.yml file
+4. Commit the _freeze/ files and the .qmd files
+5. Push to git
+6. Website should automatically update. 
