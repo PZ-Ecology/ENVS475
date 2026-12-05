@@ -1,5 +1,152 @@
 [
   {
+    "objectID": "lecture/week_01_intro.html",
+    "href": "lecture/week_01_intro.html",
+    "title": "Lecture Week 1: Course Intro",
+    "section": "",
+    "text": "This week we will introduce the course, go over the syllabus and set up our R Studio project for the course."
+  },
+  {
+    "objectID": "lecture/week_01_intro.html#overview",
+    "href": "lecture/week_01_intro.html#overview",
+    "title": "Lecture Week 1: Course Intro",
+    "section": "",
+    "text": "This week we will introduce the course, go over the syllabus and set up our R Studio project for the course."
+  },
+  {
+    "objectID": "lecture/week_01_intro.html#outline",
+    "href": "lecture/week_01_intro.html#outline",
+    "title": "Lecture Week 1: Course Intro",
+    "section": "Outline",
+    "text": "Outline\n\nLecture meeting Location and time: WS 245, MWF 11-11:50 AM\nOffice Hours:\n\n\nAbout me\n\nLeadville, Red Rocks CC, CSU, UC in NZ\n\n\n\nAbout you\n\nName, Class, Favorite animal, what your hoping to get out of this course\n\n\n\nCourse Objectives - Applied statistics\n\nPractical information for analyzing data\nHow to get data into R\nExplore, manipulate, visualize\nSummarize\nStatistical analysis and interpretation\nStudy design\nsecondary objective interspersed throughout course\n\n\n\nSoftware\n\nR and Rstudio\nDownload before next class (instructions at end)\nSpreadsheet software\n\n\n\nWhy R\n\nIn demand skill\nVersatile\nIt is the future\nApplied stats\ndon’t waste your time calculating by hand\nHave more time to do better science\nClass mantra:\n\n\nWork hard, learn a game-changing tool for your research, and have an incredibly in-demand skill to help land you a job!\n\n\n\nCourse structure\n\nWeekly topic\n\nOverview\nExamples\nInterpretation\n\nLive Coding in front of the class\nOpen time to work on HW in class\n\n\n\nCourse Grade\n\n11 graded homework assignments (70% of grade)\n\n1 homework grade will be dropped\n10 HWs each worth ~7% of your final grade\n\nFinal project (30% of grade)\n\nlast 3 weeks of course\n3 “mini” assignments\n\nFind a data set (5%)\nSummarize data and outline analysis (10%)\nFull analysis (15%)\n\n\n\n\n\nWeekly homework assignment\n\nHomework is due by Sunday at 11:59 PM\nAutomatic grace period of 2 days with no late penalty\nHomework solutions will be posted on D2L Wednesday morning\nAssignment submissions after the the solutions have been posted will receive a 50% penalty\nI will attempt to provide some time to work on HW in class each week\nStart HW early, bring questions to class\n\n\n\nHomework grading rubric\n\nCompletion (up to 50%)\nAccuracy (up to 40%)\n\nA subset of the questions will be graded in detail\nI will look for correct values, plots, interpretation, etc.\n\nSyntax (up to 10%)\n\nDoes the code run (regardless of answer/value/output)?\nIs all superfluous code removed?\n\nLate penalty\n\n50% penalty for submissions made after the grace period.\n\n\n\n\n\n\n\n\n\n\n\n\nAttribute\nFull points\nMost points\nPartial points\nNo Points\n\n\n\n\nCompleteness\n5 points. Complete assignment is submitted. An attempt is made to answer all questions.\n3 points. At least half the assignment is complete. An attempt is made to answer most questions\n2 Point. Less than half the assignment is complete.\n0 Points. Assignment is not turned in.\n\n\nValues\n4 points. All the graded parts are correct. The values/plots/interpretations match the solution key.\n3 points. Most of the graded sections are correct and match the solution key.\n2 points. Some of the graded sections are correct and match the solution key.\n0 points. None of the graded sections are correct and match the solution key.\n\n\nSyntax\n1 point. All code runs correctly. There is no superfluous code in the document. Quarto documents render correctly\n0.9 points. Nearly all code runs correctly, with only a minor error and/or very little superfluous code in the document. Quarto documents render correctly\n0.5 points. Not all the code runs correctly. There are a few minor or one major errors and/or some superfluous code.\n0 points. Very little or none of the code runs correctly. There are several minor or more than two major errors and/or excessive superfluouscode.\n\n\n\n\n\nReadings\n\nApplied Statistics with R, 2nd ed. by Justin Touchon\nAvailable from CMU library\nOther free, online readings as assigned\nReadings are optional and for your own personal edification"
+  },
+  {
+    "objectID": "lecture/week_01_intro.html#software-installation",
+    "href": "lecture/week_01_intro.html#software-installation",
+    "title": "Lecture Week 1: Course Intro",
+    "section": "Software Installation",
+    "text": "Software Installation\n\nDownload R\n\nclick appropriate link (Windows, Mac, Linux) for your machine near the top of the page\n\nDownload R Studio"
+  },
+  {
+    "objectID": "lecture/week_01_intro.html#project-setup",
+    "href": "lecture/week_01_intro.html#project-setup",
+    "title": "Lecture Week 1: Course Intro",
+    "section": "Project setup",
+    "text": "Project setup\n\nCreate Project\n\nCreate an ENVS475 folder somewhere on your computer\n\n\n\nCould be on Desktop, in your Documents, etc.\n\nDoesn’t matter, as long as you know where it is.\n\n\nOpen RStudio\n\nClick on File –&gt; New Project –&gt; Existing Directory then Browse and select your “ENVS475” Folder.\nCheck that you can see “ENVS475” in the top right corner of RStudio\n\n\nWhen you are taking notes in class, working on homework assignments, etc., ALWAYS MAKE SURE YOU ARE IN THE CORRECT PROJECT! i.e., check that is says “ENVS475” in top right corner\n\n\nWorskpace save option: Never\n\nNever save your work space image\nClick on Tools –&gt; Global Options and select the General tab\n\nUnder the “Save workspace to .Rdata on exit:” option, select Never\n\n\n\nSaving scripts\n\nAlways manually save the script you’re working on by clicking on the floppy disk icon or pressing Ctrl + S on a laptop or Cmd + S on a Mac\n\n\n\nOpen project\n\nAlways make sure to open up the project (icon is a little blue box with R inside of it, and file extension is .Rproj) at the beginning of class or when you’re working on it at home\n\nIf you try to just open up a script, it will open it in “project-none” directory\n\nWhen you save, it will go to whatever default directory is set up\nIn other words, it may be hard to find, and you would then need to copy/paste your updated document back into your project\n\nAvoid this by always opening up the project\n\n\n\n\n\nOrganize Project with Subfolders\n\nIn the “Files” pane, press the New Folder button and create the following folders (make sure spelling/capitalization matches exactly):\n\nScripts\n\nData\n\nAssignments\n\nOther_Resources\n\n\n\nFile names\n\nR doesn’t always do well with spaces in file names\navoid potential issues by using “_” or “-” in file names instead of spaces\n\nDon’t use any other special characters like ., ,, @, !\nDon’t begin a file name with a number\nDo:\n\n“Other_resources”\n“last-name_homework-1”\n“data-table-notes”\n\nDo NOT:\n\n“Other resources”\n“2nd week home work, lastname”\n\n\n\n\n\nScripts\n\nTake notes and write code live demo’d in class\n\nMake a new script by clicking the New File button or using the Ctrl-Shift-N keyboard shortcut (Cmd-Shift-N) on Mac\n\nAdd the following code to your script:\n\n\n# my first script\n2+2\nx = 5\nx\n\nsave your script by clicking on the floppy disk icon or pressing Ctrl + S on a laptop or Cmd + S on a Mac\n\nname the file “my-first-script.R’ and make sure to save it in your”Scripts” folder\n\n\n\nData\n\nSave all necessary data files here\n\nWe will be working with lots of data files in this class\n\nMost files will be comma-separated-value files or plain text files (.csvor .txt file extensions, respectively)\n\nGo to the Datasets section of the website and download the “Portal Surveys csv” file\n\nMake sure to save the file in the “Data” folder and that the name is “surveys.csv”\n\nGo to the “Files” pane in Rstudio and make sure you can see the surveys.csv file in the Data folder\n\n\n\nLibraries\nRun the following line of code once on each machine you will use:\ninstall.packages(c(\"tidyverse\", \"lme4\", \"multcomp\", \"car\", \"MASS\", \"here\", \"fitdistrplus\", \"broom\", \"cowplot\", \"emmmeans\", \"aod\", \"lmtest\", \"qqconf\"))\n\n\n\n\n\n\nImportant\n\n\n\n\nYou only need to install the package ONCE\nEvery time you start/open R Studio, you need to load the packages by using the library() function\ni.e., at the top of each script you write, you should have something like the following:\n\nlibrary(tidyverse)\nlibrary(MASS)\netc.\n\n\n\n\n\n\nDownload Data\n\nIn lecture, we will primarily be working with the RxP.csv data.\n\nBe sure to put it in your data/ folder\n\nHomework assignments will generally require other data files\n\nThe top of each assignment will clearly indicate which data is needed\nWhere to get it from\nGenerally found on D2L"
+  },
+  {
+    "objectID": "lecture/week_01_intro.html#first-assignment",
+    "href": "lecture/week_01_intro.html#first-assignment",
+    "title": "Lecture Week 1: Course Intro",
+    "section": "First assignment",
+    "text": "First assignment\n\nDownload R\nDownload R Studio\nMake an ENVS475 project\nDownload libraries (see above)\nCopy and run the following code\n\n\nlibrary(tidyverse)\ndata(\"starwars\")\nstarwars |&gt;\n  filter(homeworld == \"Tatooine\") |&gt;\n  select(name) |&gt;\n  unique()\n\n# A tibble: 10 × 1\n   name              \n   &lt;chr&gt;             \n 1 Luke Skywalker    \n 2 C-3PO             \n 3 Darth Vader       \n 4 Owen Lars         \n 5 Beru Whitesun Lars\n 6 R5-D4             \n 7 Biggs Darklighter \n 8 Anakin Skywalker  \n 9 Shmi Skywalker    \n10 Cliegg Lars       \n\n\n\nShow your instructor that your output matches the example above"
+  },
+  {
+    "objectID": "Syllabus_2026.html",
+    "href": "Syllabus_2026.html",
+    "title": "Syllabus 2026",
+    "section": "",
+    "text": "Instructor Name: Dr. Justin Pomeranz\nEmail: jpomeranz@coloradomesa.edu\nOffice: Wubben 230E\nOffice Hours:\n\nMonday and Friday 1-1:50 pm\nWednesday 9-9:50 AM\nor by appointment (email me to schedule in-person or virtual)"
+  },
+  {
+    "objectID": "Syllabus_2026.html#instructor-information",
+    "href": "Syllabus_2026.html#instructor-information",
+    "title": "Syllabus 2026",
+    "section": "",
+    "text": "Instructor Name: Dr. Justin Pomeranz\nEmail: jpomeranz@coloradomesa.edu\nOffice: Wubben 230E\nOffice Hours:\n\nMonday and Friday 1-1:50 pm\nWednesday 9-9:50 AM\nor by appointment (email me to schedule in-person or virtual)"
+  },
+  {
+    "objectID": "Syllabus_2026.html#course-information",
+    "href": "Syllabus_2026.html#course-information",
+    "title": "Syllabus 2026",
+    "section": "Course Information",
+    "text": "Course Information\nCourse Title: Experimental Design and Analysis, ENVS 475\nCRN: 46777\nCourse Delivery Method: Campus\nClass Time: Monday, Wednesday, and Friday 2-2:50 pm\nClassroom: Wubben 245\nPrerequisites: ENVS 204 or ENVS 221, STAT 200\nDrop Date: April 6th. 2026\nLecture Hours: 3"
+  },
+  {
+    "objectID": "Syllabus_2026.html#course-description",
+    "href": "Syllabus_2026.html#course-description",
+    "title": "Syllabus 2026",
+    "section": "COURSE DESCRIPTION",
+    "text": "COURSE DESCRIPTION\nThis course will give you practical information on designing experiments and analyzing data in various areas of environmental science. We will cover experimental design, data curation and preparation, and statistical analyses. We also cover many different types of statistical tests using data from various areas of environmental science. When using these tests you need to keep in mind the earlier things you learned. In addition, you’ll learn how to use the R statistical programming language.\nThis course follows the “I do, we do, you do” format. Generally, we will cover one topic in class per week. A typical lecture will consist of me live coding in front of the class with structured activities or problems for you to work on, and open time to work on the weekly homework assignment."
+  },
+  {
+    "objectID": "Syllabus_2026.html#program-student-learning-outcomes",
+    "href": "Syllabus_2026.html#program-student-learning-outcomes",
+    "title": "Syllabus 2026",
+    "section": "PROGRAM STUDENT LEARNING OUTCOMES",
+    "text": "PROGRAM STUDENT LEARNING OUTCOMES\n\nImport environmental data into statistical software. (Specialized knowledge, quantitative fluency)\nDevelop a workflow to clean and prepare data for analysis. (Quantitative fluency, applied learning).\nEvaluate statistical models for suitability to scientific questions and data characteristics. (Quantitative fluency, critical thinking)\nEvaluate statistical model adequacy using diagnostic output and relevant model assumptions. (Quantitative fluency, critical thinking, applied learning)\nAnalyze statistical model output in relation to scientific questions. (Quantitative fluency, critical thinking)\nCreate graphs and tables to effectively communicate data and conclusions. (Quantitative fluency, critical thinking, applied learning)"
+  },
+  {
+    "objectID": "Syllabus_2026.html#course-communication",
+    "href": "Syllabus_2026.html#course-communication",
+    "title": "Syllabus 2026",
+    "section": "COURSE COMMUNICATION",
+    "text": "COURSE COMMUNICATION\nAll communication in this course will be made via your CMU email account and through this D2L page. Please check your CMU email and the D2L page regularly.\n\nEmail Etiquette\nPlease follow proper email etiquette:\n\nInclude the course name and topic in the subject of the message (example: ENVS475 - Question on Homework 02)\n\nBegin emails with a salutation such as “Hi Justin,”\n\nConclude your email with a closing statement such as “Thank you,” or “Sincerely,” and include your full or preferred name\n\nI will do my best to respond within 2 working days."
+  },
+  {
+    "objectID": "Syllabus_2026.html#required-texts-and-supplies-all-free",
+    "href": "Syllabus_2026.html#required-texts-and-supplies-all-free",
+    "title": "Syllabus 2026",
+    "section": "REQUIRED TEXTS AND SUPPLIES (ALL FREE)",
+    "text": "REQUIRED TEXTS AND SUPPLIES (ALL FREE)\n\nTEXTS:\nApplied Statistics with R: A practical guide for the life sciences by Justin Touchon. ISBN:9780197797358. Available through the CMU Library\nR for Data Science by Hadley Wickham and Garrett Grolemund\nAvailable for free online"
+  },
+  {
+    "objectID": "Syllabus_2026.html#statistical-software",
+    "href": "Syllabus_2026.html#statistical-software",
+    "title": "Syllabus 2026",
+    "section": "STATISTICAL SOFTWARE",
+    "text": "STATISTICAL SOFTWARE\nAll the software required for this course is available on the ENVS laptops in the classroom. Likewise, computers in the WS building and library should have software programs installed.\nIf you own a personal computer (laptop or desktop), you are strongly encouraged to download the programs so you can work on them at home. If you have a laptop, please bring it to class whenever you are able.\n\nR and RStudio\nFor instructions, click here. Please note that this is a 2-step process. You need to install R before you install RStudio.\nPlease install both of these ASAP\nGet in touch with me if you have any problems\n\n\nExcel\nYou should have access to Microsoft programs through your CMU account. Additionally, free resources such as Google Sheets should have most or all of the functionality required.\nIf you use Google sheets, make sure you can export the file as a .csv"
+  },
+  {
+    "objectID": "Syllabus_2026.html#why-r",
+    "href": "Syllabus_2026.html#why-r",
+    "title": "Syllabus 2026",
+    "section": "Why R?",
+    "text": "Why R?\nR is a free, open source language which is widely used in the fields of Environmental Science, Ecology and beyond. R runs on all platforms (Windows, Mac, Linux) and is one solution to the replication crisis currently happening in science. Furthermore, R is an in-demand skill which will make you competitive on the job market."
+  },
+  {
+    "objectID": "Syllabus_2026.html#lessoninstructional-materials",
+    "href": "Syllabus_2026.html#lessoninstructional-materials",
+    "title": "Syllabus 2026",
+    "section": "LESSON/INSTRUCTIONAL MATERIALS",
+    "text": "LESSON/INSTRUCTIONAL MATERIALS\nI have attempted to make this course as hands-on as possible. I have found that the best way to learn coding and statistics is to do coding and statistics. Further, these tasks are easier to do when you have someone around you can ask questions of when you inevitably run into problems or errors. This is true when making calculations by hand, but is even more so when using analysis software. In order to reserve as much class time for working on problems and homework assignments, it is vital that you read the assigned book chapters and get started on the weekly homework assignments before coming to class.\nMake sure to reference the class schedule regularly to ensure you know what we will be covering on that day. In general, we will spend 1-3 class periods on a given topic. I will usually begin class with a brief introduction or review of the material we are working on, with the majority of our in-class time being dedicated to working through problems and homework assignments.\n\nAn outline of the weekly notes will be posted on D2L\n\nThe outline may differ from the in-class lecture"
+  },
+  {
+    "objectID": "Syllabus_2026.html#course-policies",
+    "href": "Syllabus_2026.html#course-policies",
+    "title": "Syllabus 2026",
+    "section": "Course Policies",
+    "text": "Course Policies\n\nMETHODS OF EVALUATION/GRADING POLICY\nGrade Distribution Percentage\n11 Graded Homeworks 70%\n\n1 HW will be dropped\nEach of the 10 graded HWs = ~7% of your total grade\n\nFinal Project 30%\n\n3 “mini” assignments as part of the Final Project\n\nFind a data set (5% of total grade)\n\nSummarize data and outline analysis (10% of total grade)\n\nFull analysis (15% of total grade)\n\n\n\n\nGrading Scale\nA = 90 - 100%\nB = 80 - 89.9%\nC = 70 - 79.9%\nD = 60 - 69.9%\nF = &lt; 60%\nFinal Grade Rounding policy: Final grades within 0.5% will be rounded to the next letter grade. For example, an 89.5% will be entered as an A, but an 89.4% will be entered as a B."
+  },
+  {
+    "objectID": "Syllabus_2026.html#assignment-expectations",
+    "href": "Syllabus_2026.html#assignment-expectations",
+    "title": "Syllabus 2026",
+    "section": "ASSIGNMENT EXPECTATIONS",
+    "text": "ASSIGNMENT EXPECTATIONS\n\nHomework\nThere will be weekly homework assignments. Homework assignments need to be turned in on an individual basis, but you are allowed (and encouraged!) to work on them in groups. Homework assignments will all be turned in via the appropriate links in D2L.\nHomework is assigned weekly on Mondays and due the following Sunday, with a grace period of 2 days (i.e., as long as homework is submitted before class on Wednesday, you do not need to request an extension).\nHomework turned in after the grace period will be docked 50%.\nSolutions to homework will generally be posted on the Wednesday after they are due (i.e., after the late submission window closes).\n\n\nHomework grading rubric\n\nCompletion (up to 50%)\nAccuracy (up to 40%)\n\nA subset of the questions will be graded in detail\nI will look for correct values, plots, interpretation, etc.\n\nSyntax (up to 10%)\n\nDoes the code run (regardless of answer/value/output)?\nIs all superfluous code removed?\n\nLate penalty\n\n50% penalty for submissions made after the grace period.\n\n\n\n\n\n\n\n\n\n\n\n\nAttribute\nFull points\nMost points\nPartial points\nNo Points\n\n\n\n\nCompleteness\n5 points. Complete assignment is submitted. An attempt is made to answer all questions.\n3 points. At least half the assignment is complete. An attempt is made to answer most questions\n2 Point. Less than half the assignment is complete.\n0 Points. Assignment is not turned in.\n\n\nValues\n4 points. All the graded parts are correct. The values/plots/interpretations match the solution key.\n3 points. Most of the graded sections are correct and match the solution key.\n2 points. Some of the graded sections are correct and match the solution key.\n0 points. None of the graded sections are correct and match the solution key.\n\n\nSyntax\n1 point. All code runs correctly. There is no superfluous code in the document. Quarto documents render correctly\n0.9 points. Nearly all code runs correctly, with only a minor error and/or very little superfluous code in the document. Quarto documents render correctly\n0.5 points. Not all the code runs correctly. There are a few minor or one major errors and/or some superfluous code.\n0 points. Very little or none of the code runs correctly. There are several minor or more than two major errors and/or excessive superfluous code.\n\n\n\nSolutions to assignments will be posted on D2L and/or will be gone over in class. Solutions will generally be posted on Wednesdays, after the late submission window closes."
+  },
+  {
+    "objectID": "Syllabus_2026.html#attendance-policy",
+    "href": "Syllabus_2026.html#attendance-policy",
+    "title": "Syllabus 2026",
+    "section": "ATTENDANCE POLICY",
+    "text": "ATTENDANCE POLICY\nI expect that you come to class having completed the reading assignments, homework, etc. and ready to participate and engage with the lecture material, as well as work on the problem sets and homework assignments, and to ask me questions. However, I will not be taking attendance in this class. All the learning materials for this course are available on the website and D2L. If you miss a day, it is your responsibility to catch up on what you missed and go over the learning materials.\nIf you are sick or have excused absences, please get in touch with me ASAP to make arrangements to make up any assignments or due dates that you may miss."
+  },
+  {
+    "objectID": "Syllabus_2026.html#supplemental-help",
+    "href": "Syllabus_2026.html#supplemental-help",
+    "title": "Syllabus 2026",
+    "section": "SUPPLEMENTAL HELP",
+    "text": "SUPPLEMENTAL HELP\nIn coordination with Educational Access Services, reasonable accommodations will be provided for qualified students with disabilities. Students should contact Educational Access Services at 970-248-1856 or Houston Hall, Suite 108 as soon as possible. Please visit https://www.coloradomesa.edu/educational-access for additional information. If you wish to discuss academic accommodations, please contact me as soon as possible."
+  },
+  {
+    "objectID": "Syllabus_2026.html#minimum-technology-and-skills-requirement",
+    "href": "Syllabus_2026.html#minimum-technology-and-skills-requirement",
+    "title": "Syllabus 2026",
+    "section": "MINIMUM TECHNOLOGY AND SKILLS REQUIREMENT",
+    "text": "MINIMUM TECHNOLOGY AND SKILLS REQUIREMENT\nYou will need basic computer skills and should be comfortable using a word processing program, browsing for files, and copying and pasting between programs. You will need a computer that connects to high-speed internet. Your username and password are required for access. If you do not own a computer or if your computer malfunctions during the term, you will be expected to identify a computer to use. Technology issues are not an excuse for missed or late work.\nTo have the best learning experience possible, please be sure you have access to Colorado Mesa University’s recommended technology."
+  },
+  {
     "objectID": "lecture/week_03_distributions.html",
     "href": "lecture/week_03_distributions.html",
     "title": "Lecture Week 03: Distributions",
@@ -117,152 +264,5 @@
     "title": "Lecture Week 03: Distributions",
     "section": "3.16 Alternative statistical methods when working with non-normal data",
     "text": "3.16 Alternative statistical methods when working with non-normal data\n\nAs mentioned above, transformations have been common in statistical analyses\nWe will go over them as needed in class\nGenerally, better options now exist and we will go over a few of them later in the semester"
-  },
-  {
-    "objectID": "Syllabus_2026.html",
-    "href": "Syllabus_2026.html",
-    "title": "Syllabus 2026",
-    "section": "",
-    "text": "Instructor Name: Dr. Justin Pomeranz\nEmail: jpomeranz@coloradomesa.edu\nOffice: Wubben 230E\nOffice Hours:\n\nMonday and Friday 1-1:50 pm\nWednesday 9-9:50 AM\nor by appointment (email me to schedule in-person or virtual)"
-  },
-  {
-    "objectID": "Syllabus_2026.html#instructor-information",
-    "href": "Syllabus_2026.html#instructor-information",
-    "title": "Syllabus 2026",
-    "section": "",
-    "text": "Instructor Name: Dr. Justin Pomeranz\nEmail: jpomeranz@coloradomesa.edu\nOffice: Wubben 230E\nOffice Hours:\n\nMonday and Friday 1-1:50 pm\nWednesday 9-9:50 AM\nor by appointment (email me to schedule in-person or virtual)"
-  },
-  {
-    "objectID": "Syllabus_2026.html#course-information",
-    "href": "Syllabus_2026.html#course-information",
-    "title": "Syllabus 2026",
-    "section": "Course Information",
-    "text": "Course Information\nCourse Title: Experimental Design and Analysis, ENVS 475\nCRN: 46777\nCourse Delivery Method: Campus\nClass Time: Monday, Wednesday, and Friday 2-2:50 pm\nClassroom: Wubben 245\nPrerequisites: ENVS 204 or ENVS 221, STAT 200\nDrop Date: April 6th. 2026\nLecture Hours: 3"
-  },
-  {
-    "objectID": "Syllabus_2026.html#course-description",
-    "href": "Syllabus_2026.html#course-description",
-    "title": "Syllabus 2026",
-    "section": "COURSE DESCRIPTION",
-    "text": "COURSE DESCRIPTION\nThis course will give you practical information on designing experiments and analyzing data in various areas of environmental science. We will cover experimental design, data curation and preparation, and statistical analyses. We also cover many different types of statistical tests using data from various areas of environmental science. When using these tests you need to keep in mind the earlier things you learned. In addition, you’ll learn how to use the R statistical programming language.\nThis course follows the “I do, we do, you do” format. Generally, we will cover one topic in class per week. A typical lecture will consist of me live coding in front of the class with structured activities or problems for you to work on, and open time to work on the weekly homework assignment."
-  },
-  {
-    "objectID": "Syllabus_2026.html#program-student-learning-outcomes",
-    "href": "Syllabus_2026.html#program-student-learning-outcomes",
-    "title": "Syllabus 2026",
-    "section": "PROGRAM STUDENT LEARNING OUTCOMES",
-    "text": "PROGRAM STUDENT LEARNING OUTCOMES\n\nImport environmental data into statistical software. (Specialized knowledge, quantitative fluency)\nDevelop a workflow to clean and prepare data for analysis. (Quantitative fluency, applied learning).\nEvaluate statistical models for suitability to scientific questions and data characteristics. (Quantitative fluency, critical thinking)\nEvaluate statistical model adequacy using diagnostic output and relevant model assumptions. (Quantitative fluency, critical thinking, applied learning)\nAnalyze statistical model output in relation to scientific questions. (Quantitative fluency, critical thinking)\nCreate graphs and tables to effectively communicate data and conclusions. (Quantitative fluency, critical thinking, applied learning)"
-  },
-  {
-    "objectID": "Syllabus_2026.html#course-communication",
-    "href": "Syllabus_2026.html#course-communication",
-    "title": "Syllabus 2026",
-    "section": "COURSE COMMUNICATION",
-    "text": "COURSE COMMUNICATION\nAll communication in this course will be made via your CMU email account and through this D2L page. Please check your CMU email and the D2L page regularly.\n\nEmail Etiquette\nPlease follow proper email etiquette:\n\nInclude the course name and topic in the subject of the message (example: ENVS475 - Question on Homework 02)\n\nBegin emails with a salutation such as “Hi Justin,”\n\nConclude your email with a closing statement such as “Thank you,” or “Sincerely,” and include your full or preferred name\n\nI will do my best to respond within 2 working days."
-  },
-  {
-    "objectID": "Syllabus_2026.html#required-texts-and-supplies-all-free",
-    "href": "Syllabus_2026.html#required-texts-and-supplies-all-free",
-    "title": "Syllabus 2026",
-    "section": "REQUIRED TEXTS AND SUPPLIES (ALL FREE)",
-    "text": "REQUIRED TEXTS AND SUPPLIES (ALL FREE)\n\nTEXTS:\nApplied Statistics with R: A practical guide for the life sciences by Justin Touchon. ISBN:9780197797358. Available through the CMU Library\nR for Data Science by Hadley Wickham and Garrett Grolemund\nAvailable for free online"
-  },
-  {
-    "objectID": "Syllabus_2026.html#statistical-software",
-    "href": "Syllabus_2026.html#statistical-software",
-    "title": "Syllabus 2026",
-    "section": "STATISTICAL SOFTWARE",
-    "text": "STATISTICAL SOFTWARE\nAll the software required for this course is available on the ENVS laptops in the classroom. Likewise, computers in the WS building and library should have software programs installed.\nIf you own a personal computer (laptop or desktop), you are strongly encouraged to download the programs so you can work on them at home. If you have a laptop, please bring it to class whenever you are able.\n\nR and RStudio\nFor instructions, click here. Please note that this is a 2-step process. You need to install R before you install RStudio.\nPlease install both of these ASAP\nGet in touch with me if you have any problems\n\n\nExcel\nYou should have access to Microsoft programs through your CMU account. Additionally, free resources such as Google Sheets should have most or all of the functionality required.\nIf you use Google sheets, make sure you can export the file as a .csv"
-  },
-  {
-    "objectID": "Syllabus_2026.html#why-r",
-    "href": "Syllabus_2026.html#why-r",
-    "title": "Syllabus 2026",
-    "section": "Why R?",
-    "text": "Why R?\nR is a free, open source language which is widely used in the fields of Environmental Science, Ecology and beyond. R runs on all platforms (Windows, Mac, Linux) and is one solution to the replication crisis currently happening in science. Furthermore, R is an in-demand skill which will make you competitive on the job market."
-  },
-  {
-    "objectID": "Syllabus_2026.html#lessoninstructional-materials",
-    "href": "Syllabus_2026.html#lessoninstructional-materials",
-    "title": "Syllabus 2026",
-    "section": "LESSON/INSTRUCTIONAL MATERIALS",
-    "text": "LESSON/INSTRUCTIONAL MATERIALS\nI have attempted to make this course as hands-on as possible. I have found that the best way to learn coding and statistics is to do coding and statistics. Further, these tasks are easier to do when you have someone around you can ask questions of when you inevitably run into problems or errors. This is true when making calculations by hand, but is even more so when using analysis software. In order to reserve as much class time for working on problems and homework assignments, it is vital that you read the assigned book chapters and get started on the weekly homework assignments before coming to class.\nMake sure to reference the class schedule regularly to ensure you know what we will be covering on that day. In general, we will spend 1-3 class periods on a given topic. I will usually begin class with a brief introduction or review of the material we are working on, with the majority of our in-class time being dedicated to working through problems and homework assignments.\n\nAn outline of the weekly notes will be posted on D2L\n\nThe outline may differ from the in-class lecture"
-  },
-  {
-    "objectID": "Syllabus_2026.html#course-policies",
-    "href": "Syllabus_2026.html#course-policies",
-    "title": "Syllabus 2026",
-    "section": "Course Policies",
-    "text": "Course Policies\n\nMETHODS OF EVALUATION/GRADING POLICY\nGrade Distribution Percentage\n11 Graded Homeworks 70%\n\n1 HW will be dropped\nEach of the 10 graded HWs = ~7% of your total grade\n\nFinal Project 30%\n\n3 “mini” assignments as part of the Final Project\n\nFind a data set (5% of total grade)\n\nSummarize data and outline analysis (10% of total grade)\n\nFull analysis (15% of total grade)\n\n\n\n\nGrading Scale\nA = 90 - 100%\nB = 80 - 89.9%\nC = 70 - 79.9%\nD = 60 - 69.9%\nF = &lt; 60%\nFinal Grade Rounding policy: Final grades within 0.5% will be rounded to the next letter grade. For example, an 89.5% will be entered as an A, but an 89.4% will be entered as a B."
-  },
-  {
-    "objectID": "Syllabus_2026.html#assignment-expectations",
-    "href": "Syllabus_2026.html#assignment-expectations",
-    "title": "Syllabus 2026",
-    "section": "ASSIGNMENT EXPECTATIONS",
-    "text": "ASSIGNMENT EXPECTATIONS\n\nHomework\nThere will be weekly homework assignments. Homework assignments need to be turned in on an individual basis, but you are allowed (and encouraged!) to work on them in groups. Homework assignments will all be turned in via the appropriate links in D2L.\nHomework is assigned weekly on Mondays and due the following Sunday, with a grace period of 2 days (i.e., as long as homework is submitted before class on Wednesday, you do not need to request an extension).\nHomework turned in after the grace period will be docked 50%.\nSolutions to homework will generally be posted on the Wednesday after they are due (i.e., after the late submission window closes).\n\n\nHomework grading rubric\n\nCompletion (up to 50%)\nAccuracy (up to 40%)\n\nA subset of the questions will be graded in detail\nI will look for correct values, plots, interpretation, etc.\n\nSyntax (up to 10%)\n\nDoes the code run (regardless of answer/value/output)?\nIs all superfluous code removed?\n\nLate penalty\n\n50% penalty for submissions made after the grace period.\n\n\n\n\n\n\n\n\n\n\n\n\nAttribute\nFull points\nMost points\nPartial points\nNo Points\n\n\n\n\nCompleteness\n5 points. Complete assignment is submitted. An attempt is made to answer all questions.\n3 points. At least half the assignment is complete. An attempt is made to answer most questions\n2 Point. Less than half the assignment is complete.\n0 Points. Assignment is not turned in.\n\n\nValues\n4 points. All the graded parts are correct. The values/plots/interpretations match the solution key.\n3 points. Most of the graded sections are correct and match the solution key.\n2 points. Some of the graded sections are correct and match the solution key.\n0 points. None of the graded sections are correct and match the solution key.\n\n\nSyntax\n1 point. All code runs correctly. There is no superfluous code in the document. Quarto documents render correctly\n0.9 points. Nearly all code runs correctly, with only a minor error and/or very little superfluous code in the document. Quarto documents render correctly\n0.5 points. Not all the code runs correctly. There are a few minor or one major errors and/or some superfluous code.\n0 points. Very little or none of the code runs correctly. There are several minor or more than two major errors and/or excessive superfluous code.\n\n\n\nSolutions to assignments will be posted on D2L and/or will be gone over in class. Solutions will generally be posted on Wednesdays, after the late submission window closes."
-  },
-  {
-    "objectID": "Syllabus_2026.html#attendance-policy",
-    "href": "Syllabus_2026.html#attendance-policy",
-    "title": "Syllabus 2026",
-    "section": "ATTENDANCE POLICY",
-    "text": "ATTENDANCE POLICY\nI expect that you come to class having completed the reading assignments, homework, etc. and ready to participate and engage with the lecture material, as well as work on the problem sets and homework assignments, and to ask me questions. However, I will not be taking attendance in this class. All the learning materials for this course are available on the website and D2L. If you miss a day, it is your responsibility to catch up on what you missed and go over the learning materials.\nIf you are sick or have excused absences, please get in touch with me ASAP to make arrangements to make up any assignments or due dates that you may miss."
-  },
-  {
-    "objectID": "Syllabus_2026.html#supplemental-help",
-    "href": "Syllabus_2026.html#supplemental-help",
-    "title": "Syllabus 2026",
-    "section": "SUPPLEMENTAL HELP",
-    "text": "SUPPLEMENTAL HELP\nIn coordination with Educational Access Services, reasonable accommodations will be provided for qualified students with disabilities. Students should contact Educational Access Services at 970-248-1856 or Houston Hall, Suite 108 as soon as possible. Please visit https://www.coloradomesa.edu/educational-access for additional information. If you wish to discuss academic accommodations, please contact me as soon as possible."
-  },
-  {
-    "objectID": "Syllabus_2026.html#minimum-technology-and-skills-requirement",
-    "href": "Syllabus_2026.html#minimum-technology-and-skills-requirement",
-    "title": "Syllabus 2026",
-    "section": "MINIMUM TECHNOLOGY AND SKILLS REQUIREMENT",
-    "text": "MINIMUM TECHNOLOGY AND SKILLS REQUIREMENT\nYou will need basic computer skills and should be comfortable using a word processing program, browsing for files, and copying and pasting between programs. You will need a computer that connects to high-speed internet. Your username and password are required for access. If you do not own a computer or if your computer malfunctions during the term, you will be expected to identify a computer to use. Technology issues are not an excuse for missed or late work.\nTo have the best learning experience possible, please be sure you have access to Colorado Mesa University’s recommended technology."
-  },
-  {
-    "objectID": "lecture/week_01_intro.html",
-    "href": "lecture/week_01_intro.html",
-    "title": "Lecture Week 1: Course Intro",
-    "section": "",
-    "text": "This week we will introduce the course, go over the syllabus and set up our R Studio project for the course."
-  },
-  {
-    "objectID": "lecture/week_01_intro.html#overview",
-    "href": "lecture/week_01_intro.html#overview",
-    "title": "Lecture Week 1: Course Intro",
-    "section": "",
-    "text": "This week we will introduce the course, go over the syllabus and set up our R Studio project for the course."
-  },
-  {
-    "objectID": "lecture/week_01_intro.html#outline",
-    "href": "lecture/week_01_intro.html#outline",
-    "title": "Lecture Week 1: Course Intro",
-    "section": "Outline",
-    "text": "Outline\n\nLecture meeting Location and time: WS 245, MWF 11-11:50 AM\nOffice Hours:\n\n\nAbout me\n\nLeadville, Red Rocks CC, CSU, UC in NZ\n\n\n\nAbout you\n\nName, Class, Favorite animal, what your hoping to get out of this course\n\n\n\nCourse Objectives - Applied statistics\n\nPractical information for analyzing data\nHow to get data into R\nExplore, manipulate, visualize\nSummarize\nStatistical analysis and interpretation\nStudy design\nsecondary objective interspersed throughout course\n\n\n\nSoftware\n\nR and Rstudio\nDownload before next class (instructions at end)\nSpreadsheet software\n\n\n\nWhy R\n\nIn demand skill\nVersatile\nIt is the future\nApplied stats\ndon’t waste your time calculating by hand\nHave more time to do better science\nClass mantra:\n\n\nWork hard, learn a game-changing tool for your research, and have an incredibly in-demand skill to help land you a job!\n\n\n\nCourse structure\n\nWeekly topic\n\nOverview\nExamples\nInterpretation\n\nLive Coding in front of the class\nOpen time to work on HW in class\n\n\n\nCourse Grade\n\n11 graded homework assignments (70% of grade)\n\n1 homework grade will be dropped\n10 HWs each worth ~7% of your final grade\n\nFinal project (30% of grade)\n\nlast 3 weeks of course\n3 “mini” assignments\n\nFind a data set (5%)\nSummarize data and outline analysis (10%)\nFull analysis (15%)\n\n\n\n\n\nWeekly homework assignment\n\nHomework is due by Sunday at 11:59 PM\nAutomatic grace period of 2 days with no late penalty\nHomework solutions will be posted on D2L Wednesday morning\nAssignment submissions after the the solutions have been posted will receive a 50% penalty\nI will attempt to provide some time to work on HW in class each week\nStart HW early, bring questions to class\n\n\n\nHomework grading rubric\n\nCompletion (up to 50%)\nAccuracy (up to 40%)\n\nA subset of the questions will be graded in detail\nI will look for correct values, plots, interpretation, etc.\n\nSyntax (up to 10%)\n\nDoes the code run (regardless of answer/value/output)?\nIs all superfluous code removed?\n\nLate penalty\n\n50% penalty for submissions made after the grace period.\n\n\n\n\n\n\n\n\n\n\n\n\nAttribute\nFull points\nMost points\nPartial points\nNo Points\n\n\n\n\nCompleteness\n5 points. Complete assignment is submitted. An attempt is made to answer all questions.\n3 points. At least half the assignment is complete. An attempt is made to answer most questions\n2 Point. Less than half the assignment is complete.\n0 Points. Assignment is not turned in.\n\n\nValues\n4 points. All the graded parts are correct. The values/plots/interpretations match the solution key.\n3 points. Most of the graded sections are correct and match the solution key.\n2 points. Some of the graded sections are correct and match the solution key.\n0 points. None of the graded sections are correct and match the solution key.\n\n\nSyntax\n1 point. All code runs correctly. There is no superfluous code in the document. Quarto documents render correctly\n0.9 points. Nearly all code runs correctly, with only a minor error and/or very little superfluous code in the document. Quarto documents render correctly\n0.5 points. Not all the code runs correctly. There are a few minor or one major errors and/or some superfluous code.\n0 points. Very little or none of the code runs correctly. There are several minor or more than two major errors and/or excessive superfluouscode.\n\n\n\n\n\nReadings\n\nApplied Statistics with R, 2nd ed. by Justin Touchon\nAvailable from CMU library\nOther free, online readings as assigned\nReadings are optional and for your own personal edification"
-  },
-  {
-    "objectID": "lecture/week_01_intro.html#software-installation",
-    "href": "lecture/week_01_intro.html#software-installation",
-    "title": "Lecture Week 1: Course Intro",
-    "section": "Software Installation",
-    "text": "Software Installation\n\nDownload R\n\nclick appropriate link (Windows, Mac, Linux) for your machine near the top of the page\n\nDownload R Studio"
-  },
-  {
-    "objectID": "lecture/week_01_intro.html#project-setup",
-    "href": "lecture/week_01_intro.html#project-setup",
-    "title": "Lecture Week 1: Course Intro",
-    "section": "Project setup",
-    "text": "Project setup\n\nCreate Project\n\nCreate an ENVS475 folder somewhere on your computer\n\n\n\nCould be on Desktop, in your Documents, etc.\n\nDoesn’t matter, as long as you know where it is.\n\n\nOpen RStudio\n\nClick on File –&gt; New Project –&gt; Existing Directory then Browse and select your “ENVS475” Folder.\nCheck that you can see “ENVS475” in the top right corner of RStudio\n\n\nWhen you are taking notes in class, working on homework assignments, etc., ALWAYS MAKE SURE YOU ARE IN THE CORRECT PROJECT! i.e., check that is says “ENVS475” in top right corner\n\n\nWorskpace save option: Never\n\nNever save your work space image\nClick on Tools –&gt; Global Options and select the General tab\n\nUnder the “Save workspace to .Rdata on exit:” option, select Never\n\n\n\nSaving scripts\n\nAlways manually save the script you’re working on by clicking on the floppy disk icon or pressing Ctrl + S on a laptop or Cmd + S on a Mac\n\n\n\nOpen project\n\nAlways make sure to open up the project (icon is a little blue box with R inside of it, and file extension is .Rproj) at the beginning of class or when you’re working on it at home\n\nIf you try to just open up a script, it will open it in “project-none” directory\n\nWhen you save, it will go to whatever default directory is set up\nIn other words, it may be hard to find, and you would then need to copy/paste your updated document back into your project\n\nAvoid this by always opening up the project\n\n\n\n\n\nOrganize Project with Subfolders\n\nIn the “Files” pane, press the New Folder button and create the following folders (make sure spelling/capitalization matches exactly):\n\nScripts\n\nData\n\nAssignments\n\nOther_Resources\n\n\n\nFile names\n\nR doesn’t always do well with spaces in file names\navoid potential issues by using “_” or “-” in file names instead of spaces\n\nDon’t use any other special characters like ., ,, @, !\nDon’t begin a file name with a number\nDo:\n\n“Other_resources”\n“last-name_homework-1”\n“data-table-notes”\n\nDo NOT:\n\n“Other resources”\n“2nd week home work, lastname”\n\n\n\n\n\nScripts\n\nTake notes and write code live demo’d in class\n\nMake a new script by clicking the New File button or using the Ctrl-Shift-N keyboard shortcut (Cmd-Shift-N) on Mac\n\nAdd the following code to your script:\n\n\n# my first script\n2+2\nx = 5\nx\n\nsave your script by clicking on the floppy disk icon or pressing Ctrl + S on a laptop or Cmd + S on a Mac\n\nname the file “my-first-script.R’ and make sure to save it in your”Scripts” folder\n\n\n\nData\n\nSave all necessary data files here\n\nWe will be working with lots of data files in this class\n\nMost files will be comma-separated-value files or plain text files (.csvor .txt file extensions, respectively)\n\nGo to the Datasets section of the website and download the “Portal Surveys csv” file\n\nMake sure to save the file in the “Data” folder and that the name is “surveys.csv”\n\nGo to the “Files” pane in Rstudio and make sure you can see the surveys.csv file in the Data folder\n\n\n\nLibraries\nRun the following line of code once on each machine you will use:\ninstall.packages(c(\"tidyverse\", \"lme4\", \"multcomp\", \"car\", \"MASS\", \"here\", \"fitdistrplus\", \"broom\", \"cowplot\", \"emmmeans\", \"aod\", \"lmtest\", \"qqconf\"))\n\n\n\n\n\n\nImportant\n\n\n\n\nYou only need to install the package ONCE\nEvery time you start/open R Studio, you need to load the packages by using the library() function\ni.e., at the top of each script you write, you should have something like the following:\n\nlibrary(tidyverse)\nlibrary(MASS)\netc.\n\n\n\n\n\n\nDownload Data\n\nIn lecture, we will primarily be working with the RxP.csv data.\n\nBe sure to put it in your data/ folder\n\nHomework assignments will generally require other data files\n\nThe top of each assignment will clearly indicate which data is needed\nWhere to get it from\nGenerally found on D2L"
-  },
-  {
-    "objectID": "lecture/week_01_intro.html#first-assignment",
-    "href": "lecture/week_01_intro.html#first-assignment",
-    "title": "Lecture Week 1: Course Intro",
-    "section": "First assignment",
-    "text": "First assignment\n\nDownload R\nDownload R Studio\nMake an ENVS475 project\nDownload libraries (see above)\nCopy and run the following code\n\n\nlibrary(tidyverse)\ndata(\"starwars\")\nstarwars |&gt;\n  filter(homeworld == \"Tatooine\") |&gt;\n  select(name) |&gt;\n  unique()\n\n# A tibble: 10 × 1\n   name              \n   &lt;chr&gt;             \n 1 Luke Skywalker    \n 2 C-3PO             \n 3 Darth Vader       \n 4 Owen Lars         \n 5 Beru Whitesun Lars\n 6 R5-D4             \n 7 Biggs Darklighter \n 8 Anakin Skywalker  \n 9 Shmi Skywalker    \n10 Cliegg Lars       \n\n\n\nShow your instructor that your output matches the example above"
   }
 ]
