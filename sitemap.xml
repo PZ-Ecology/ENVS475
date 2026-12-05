@@ -1,15 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://PZ-Ecology.github.io/ENVS475/assignments/HW_02_intro-R.html</loc>
+    <lastmod>2026-12-05T03:23:15.260Z</lastmod>
+  </url>
+  <url>
     <loc>https://PZ-Ecology.github.io/ENVS475/lecture/week_03_distributions.html</loc>
-    <lastmod>2026-12-05T03:14:54.227Z</lastmod>
+    <lastmod>2026-12-05T03:23:15.266Z</lastmod>
   </url>
   <url>
     <loc>https://PZ-Ecology.github.io/ENVS475/Syllabus_2026.html</loc>
-    <lastmod>2026-12-05T03:14:54.224Z</lastmod>
+    <lastmod>2026-12-05T03:23:15.253Z</lastmod>
   </url>
   <url>
     <loc>https://PZ-Ecology.github.io/ENVS475/lecture/week_01_intro.html</loc>
-    <lastmod>2026-12-05T03:14:54.227Z</lastmod>
+    <lastmod>2026-12-05T03:23:15.266Z</lastmod>
+  </url>
+  <url>
+    <loc>https://PZ-Ecology.github.io/ENVS475/lecture/week_04_basic_stats.html</loc>
+    <lastmod>2026-12-05T03:23:15.266Z</lastmod>
   </url>
 </urlset>
