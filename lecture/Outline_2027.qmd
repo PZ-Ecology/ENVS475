@@ -14,6 +14,8 @@ Unless otherwise noted, readings refer to [The New Statistics with R (2nd ed.) b
 
 ```{r}
 #| echo: false
+#| message: false
+#| warning: false
 
 library(tidyverse)
 
@@ -27,7 +29,7 @@ dates <- seq(
 # 2. Combine with your other columns into a data frame
 schedule <- data.frame(
   Start_Date = format(dates, "%b %d"), # Formats as "Jan 05"
-  Week_Date = 1:16,
+  Week_Date = c(1:8, NA, 9:16),
   Topic = c("Introduction", "Basic Programming",
             "Distributions", "Quarto",
             "Summary Stats", "Linear Models",
