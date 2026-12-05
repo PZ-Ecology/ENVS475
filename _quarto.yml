@@ -26,8 +26,10 @@ website:
           #   href: assignments/HW_03_normal_dist.qmd
       # - text: Assignments
       #   href: assignments/index.qmd
-      # - text: Data
-      #   href: data/index.qmd
+      - text: Data
+        menu: 
+          - text: beetle.csv
+            href: data/beetle.csv
 
 format:
   html:
