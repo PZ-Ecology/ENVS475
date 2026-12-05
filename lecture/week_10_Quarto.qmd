@@ -414,7 +414,7 @@ as_tibble(PlantGrowth)
 Options available for customizing output include:
 
 | Option | Description |
-|------------------|------------------------------------------------------|
+|----|----|
 | `eval` | Evaluate the code chunk (if `false`, just echos the code into the output). |
 | `echo` | Include the source code in output |
 | `output` | Include the results of executing the code in the output (`true`, `false`, or `asis` to indicate that the output is raw markdown and should not have any of Quarto's standard enclosing markdown). |

@@ -20,7 +20,7 @@ execute:
 library(tidyverse)
 
 # data objects
-rxp <- read.csv(here::here("data/RxP.csv"), stringsAsFactors = TRUE)
+
 ```
 
 # Overview
