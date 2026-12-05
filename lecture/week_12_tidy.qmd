@@ -204,6 +204,11 @@ ggplot(table1, aes(x = year,
 
 ## `who2` data
 
+```{r}
+who2
+```
+
+
 -   Another common problem is that the columns have multiple variables in the names.\
 -   let's look at a subset of the `who2` data
     -   `who2` is also a part of the `tidyverse`\
